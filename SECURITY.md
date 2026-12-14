@@ -1,9 +1,14 @@
-# Security
+# Security Policy
 
-## Reporting Security Issues
+## Security Vulnerability Reporting
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+> [!IMPORTANT]
+> **Please do not report security vulnerabilities through public GitHub issues.**
 
-The easiest way to report a security issue is privately through GitHub. See [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability#privately-reporting-a-security-vulnerability) for full instructions.
+You may submit a report privately using the "Report a vulnerability" function of the "Security and quality" tab (or just above this text if you're already there).
 
-Alternatively, you can report a security issue via e-mail or anonymous form to the IBM Product Security Incident Response Team (PSIRT) following the guidelines under the [IBM Security Vulnerability Management](https://www.ibm.com/support/pages/ibm-security-vulnerability-management) pages.
+See [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately) for full instructions.
+
+## Contact
+
+For non-security questions, use normal issue templates. For **security**, use the "Report a vulnerability" function discussed above.
